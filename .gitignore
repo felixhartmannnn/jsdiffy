@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build / runtime artifacts
+dist/
+
+# Environment and secrets
+.env
+.env.local
+
+# OS / editor junk
+.DS_Store
+*.log
+
+# Test / coverage
+coverage/

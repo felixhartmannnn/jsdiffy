@@ -1,0 +1,15 @@
+{
+  "name": "jsdiffy",
+  "version": "1.0.0",
+  "description": "Human-friendly JSON diff CLI with normalization for ids, URLs, and timestamps",
+  "type": "module",
+  "bin": {
+    "jsdiffy": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "lint": "node src/index.js --help > /dev/null"
+  },
+  "keywords": ["json", "diff", "cli", "developer-tools"],
+  "license": "MIT"
+}
