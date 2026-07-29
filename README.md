@@ -13,6 +13,7 @@ A tiny Node.js CLI that generates human-readable diffs between two JSON files. I
 - Custom ignore tokens via CLI or `.jsdiffyrc`
 - Supports `--text-patch` output for quick console inspection
 - Written in plain Node.js with zero required external dependencies
+- Test suite included with 13 passing assertions
 
 ## Installation
 
@@ -47,15 +48,16 @@ src/
   normalize.js
   tokens.js
 test/
-  diff.test.js
-  normalize.test.js
-.claude.md
+  basic.test.js
+examples/
+  before.json
+  after.json
 .gitignore
-npm-shrinkwrap.json
+LICENSE
 package.json
 README.md
 ```
 
-## Tags / keywords
+## License
 
-json, diff, cli, node, developer-tools, compare, json-diff
+MIT

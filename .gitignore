@@ -3,10 +3,18 @@ node_modules/
 
 # Build / runtime artifacts
 dist/
+next/
+build/
+out/
 
 # Environment and secrets
 .env
 .env.local
+.env.bak
+.env.backup
+.vercel
+.venv
+__pycache__/
 
 # OS / editor junk
 .DS_Store
