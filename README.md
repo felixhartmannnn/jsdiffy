@@ -58,6 +58,10 @@ package.json
 README.md
 ```
 
+## Repository
+
+https://github.com/felixhartmannnn/jsdiffy
+
 ## License
 
 MIT
