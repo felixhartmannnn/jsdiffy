@@ -11,5 +11,13 @@
     "lint": "node src/index.js --help > /dev/null"
   },
   "keywords": ["json", "diff", "cli", "developer-tools"],
-  "license": "MIT"
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/felixhartmannnn/jsdiffy.git"
+  },
+  "homepage": "https://github.com/felixhartmannnn/jsdiffy#readme",
+  "bugs": {
+    "url": "https://github.com/felixhartmannnn/jsdiffy/issues"
+  }
 }
