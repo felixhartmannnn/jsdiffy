@@ -1,5 +1,6 @@
 # Dependencies
 node_modules/
+.pnpm-store/
 
 # Build / runtime artifacts
 dist/
@@ -9,15 +10,21 @@ out/
 
 # Environment and secrets
 .env
-.env.local
-.env.bak
-.env.backup
+.env.*
+!.env.example
 .vercel
-.venv
+
+# Python / venv
+.venv/
+venv/
 __pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
 
 # OS / editor junk
 .DS_Store
+Thumbs.db
 *.log
 
 # Test / coverage
