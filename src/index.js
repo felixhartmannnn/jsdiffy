@@ -1,3 +1,4 @@
+#!/usr/bin/env node
 import { loadValue, normalize } from './normalize.js';
 import { buildDiffText, diffObjects } from './diff.js';
 import { parseIgnoreTokens } from './tokens.js';
